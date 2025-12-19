@@ -70,4 +70,4 @@ Campus View is an interactive 2D graphics simulation built with OpenGL and GLUT 
 ![Day Mode](https://github.com/sabnamparvinbristy/campusview/blob/df913877c47f073428b69a2ddd5f3efacc91479e/Screenshot%20(21).png)
 
 ### Night Mode  
-![Night Mode]()
+![Night Mode](https://github.com/sabnamparvinbristy/campusview/blob/acf0144dc160a9908935f8010d628f558ad830a3/Screenshot%20(22).png)

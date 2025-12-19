@@ -1,0 +1,22 @@
+# Compiled files
+bin/
+obj/
+*.exe
+*.o
+
+# IDE files (Code::Blocks)
+*.cbp
+*.layout
+*.depend
+*.workspace
+
+# Audio files (if large)
+*.wav
+*.mp3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
